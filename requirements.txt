@@ -1,0 +1,2 @@
+faster-whisper==1.2.1
+av>=14,<17   # 17 ve sonrası faster-whisper 1.2.1 ile ses dosyasını açamıyor
